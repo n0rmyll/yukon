@@ -1,0 +1,34 @@
+{
+    "id": "09853d4b-72ce-47e2-a47a-379a048a2592",
+    "sceneType": "SCENE",
+    "settings": {
+        "compilerInsertSpaces": true,
+        "javaScriptInitFieldsInConstructor": true,
+        "exportClass": true,
+        "preloadPackFiles": [],
+        "createMethodName": "editorCreate",
+        "sceneKey": "snowdim",
+        "borderWidth": 1520,
+        "borderHeight": 960
+    },
+    "displayList": [
+        {
+            "type": "Image",
+            "id": "9c205d30-ab1d-4847-8fc2-867219551b4a",
+            "label": "image_1",
+            "texture": {
+                "key": "snowdim-bg"
+            },
+            "x": 746,
+            "y": 425,
+            "originY": 0.4752179305258344
+        }
+    ],
+    "plainObjects": [],
+    "meta": {
+        "app": "Phaser Editor - Scene Editor",
+        "url": "https://phaser.io/editor",
+        "contentType": "phasereditor2d.core.scene.SceneContentType",
+        "version": 5
+    }
+}
