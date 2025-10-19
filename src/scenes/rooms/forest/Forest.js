@@ -20,7 +20,7 @@ export default class Forest extends RoomScene {
       plaza: () => this.triggerRoom(300, 1240, 660),
       shack: () => this.triggerRoom(807, 500, 800),
       cove: () => this.triggerRoom(810, 254, 681),
-      lake: () => this.triggerRoom(811, 254, 681)
+      lake: () => this.triggerRoom(811, 362, 795)
     };
 
     /* END-USER-CTR-CODE */

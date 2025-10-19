@@ -1,74 +1,49 @@
-import RoomScene from '../RoomScene'
-
-import { Animation, Button, MoveTo, ShowHint, SimpleButton, Zone } from '@components/components'
-
+import RoomScene from "../RoomScene";
 
 /* START OF COMPILED CODE */
 
 export default class SnowDim extends RoomScene {
+  constructor() {
+    super("SnowDim");
 
-    constructor() {
-        super("SnowDim");
-
-        /** @type {Array<Phaser.GameObjects.Image} */
-        this.sort;
-
-
-        /* START-USER-CTR-CODE */
-
-        this.roomTriggers = {
-            
-        }
-
-        this.tables = {}
-
-        /* END-USER-CTR-CODE */
-    }
-
-    /** @returns {void} */
-    _preload() {
-
-        this.load.pack("snowdim-pack", "assets/media/rooms/snowdim/snowdim-pack.json");
-
-    }
-
-    /** @returns {void} */
-    _create() {
-
-        // bg
-        const bg = this.add.image(-16, 1, "snowdim", "snowdim-bg");
-        bg.setOrigin(0, 0);
-
-        // zone
-        const zone = this.add.rectangle(1220, 215, 115, 430);
-        zone.alpha = 0.5;
-        zone.isFilled = true;
-        zone.fillColor = 65280;
-
-        // lists
-        const sort = [];
-
-        // zone (components)
-        const zoneZone = new Zone(zone);
-        zoneZone.callback = () => this.onZoneClick();
-
-        this.sort = sort;
-
-        this.events.emit("scene-awake");
-    }
+    /** @type {Phaser.GameObjects.Image[]} */
+    this.sort;
 
 
-    /* START-USER-CODE */
+    /* START-USER-CTR-CODE */
 
-    create() {
-        super.create()
-    }
+    this.roomTriggers = {
+      
+    };
 
-    onZoneClick() {
-        //this.world.client.sendMove(1210, 460)
-    }
+    /* END-USER-CTR-CODE */
+  }
 
-    /* END-USER-CODE */
+  /** @returns {void} */
+  _preload() {
+    this.load.pack("snowdim-pack", "assets/media/rooms/snowdim/snowdim-pack.json");
+  }
+
+  /** @returns {void} */
+  _create() {
+    // bg
+    const bg = this.add.image(0, 0, "snowdim", "bg");
+    bg.setOrigin(0, 0);
+
+    // lists
+    const sort = [];
+
+    this.sort = sort;
+
+    this.events.emit("scene-awake");
+  }
+  create() {
+    super.create();
+  }
+
+  /* START-USER-CODE */
+
+  /* END-USER-CODE */
 }
 
 /* END OF COMPILED CODE */

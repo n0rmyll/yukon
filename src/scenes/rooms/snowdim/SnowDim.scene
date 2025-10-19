@@ -15,9 +15,9 @@
         {
             "type": "Image",
             "id": "9c205d30-ab1d-4847-8fc2-867219551b4a",
-            "label": "image_1",
+            "label": "bg",
             "texture": {
-                "key": "snowdim-bg"
+                "key": "bg"
             },
             "x": 746,
             "y": 425,
